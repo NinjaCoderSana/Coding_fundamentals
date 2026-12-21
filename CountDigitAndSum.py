@@ -1,0 +1,10 @@
+n = int(input("Enter any digits:"))
+sum = 0
+count = 0
+while(n > 0): #n=12345
+    last_digit = n % 10 #5
+    sum = sum + last_digit 
+    count = count + 1
+    n = n // 10 
+print(f"Sum = {sum}")
+print(f"Count = {count}")
