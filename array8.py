@@ -18,6 +18,7 @@ for i in arr:
 
 diff = expected_sum - actual_sum # x - y = 1
 diff_sqr = expected_square_sum - actual_sqr_sum #x2 - y2 = 5
+#Incomplete----
 
 
 
