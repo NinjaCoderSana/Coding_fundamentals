@@ -15,5 +15,7 @@ elif op == "%":
 
 elif op == "-":
     print(f"{a - b}")
+else:
+    print("Invalid operator")
 
     

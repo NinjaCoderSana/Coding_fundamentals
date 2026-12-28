@@ -6,18 +6,22 @@ print(f"{n}! = {fact}")
 
 #Smallest factor > 1
 
-n = int(input("Enter any number: "))
-i = 2
-while(i <= n):
-    if n % i == 0:
-        break
-    else:
-        i = i+1
-print("Smallest fact > 1 = ", i)
-if i == n:
-    print(f"{n} is a prime number")
+#n = int(input("Enter any number: "))
+
+#Handling special scenarios -
+if n < 2:
+    print("None")
 else:
-    print(f"{n} is not a prime number")
+    i = 2
+    while(i <= n):
+        if(n % i == 0):
+            break
+        else:
+            i=i+1
+    print(f"Smallest factor > 1 = {i}")
+    if i == n:
+        print(f"{n} is a prime number")
+    else:
+        print(f"{n} is not a prime number")
 
-
-    
+   
